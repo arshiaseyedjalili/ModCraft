@@ -63,6 +63,14 @@
 
 ---
 
+## مقایسه درون بازی — قبل و بعد از ساخت مود با مودکرفت
+
+<div align="center">
+  <img src="assets/modcraft-before-after.png" width="100%" alt="مقایسه ماینکرفت وانیلا قبل از مود با مود ساخته‌شده توسط مودکرفت" />
+</div>
+
+---
+
 ## تصویر زنده استودیوی Next.js 15
 
 <div align="center">

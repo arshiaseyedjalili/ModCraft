@@ -72,6 +72,15 @@ Minecraft modding breaks relentlessly across versions: Java jumped from `JDK 8` 
 
 ---
 
+## In-Game Transformation — Vanilla vs. ModCraft `Obsidian Forge`
+
+<div align="center">
+  <img src="assets/modcraft-before-after.png" width="100%" alt="Before Vanilla Minecraft vs After ModCraft Obsidian Forge Mod Gameplay" />
+  <p><sub>▲ Side-by-side gameplay showcase: <strong>Before (Vanilla Minecraft)</strong> vs. <strong>After (ModCraft-engineered <code>Obsidian Forge</code> on MC 1.21.4)</strong> — complete with glowing custom blocks, procedural 16×16 textures, 1.21.4 client item definitions &amp; Brigadier commands.</sub></p>
+</div>
+
+---
+
 ## Next.js 15 Industrial Forge IDE
 
 <div align="center">
