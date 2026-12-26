@@ -1,0 +1,25 @@
+name: 🐛 Bug Report
+description: Report a scaffolding, porting, SAT auditing, CLI, or Forge IDE bug.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: mc_env
+    attributes:
+      label: Minecraft Version, Loader & JDK
+      placeholder: "e.g., MC 1.21.4 · NeoForge · JDK 21 · Python 3.12 · Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Include the exact `modcraft ...` command or Blueprint snippet (redact any API keys).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true

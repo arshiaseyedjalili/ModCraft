@@ -1,0 +1,36 @@
+name: ✨ Feature Request / Blueprint Idea
+description: Propose a new Minecraft version rule, loader template, CLI command, or Forge IDE feature.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Version Compiler (modcraft/core/versions.py)
+        - Blueprint DSL & Scaffolder (modcraft/core/scaffolder.py)
+        - SemVer SAT & Mixin Analyzer (modcraft/core/analyzer.py)
+        - Modrinth Resolver / BM25 RAG
+        - Next.js 15 Forge IDE (web/)
+        - CLI & Documentation
+    validations:
+      required: true
+  - type: input
+    id: mc_target
+    attributes:
+      label: Target Minecraft Version & Loader
+      placeholder: "e.g., MC 1.21.5 · Fabric / NeoForge / Quilt / Forge"
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Detailed Proposal
+      description: Describe what you want to build or improve and why it helps Minecraft modders.
+    validations:
+      required: true
+  - type: checkboxes
+    id: willingness
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to submit a Pull Request for this feature.
