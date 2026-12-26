@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1628"/>
+    </linearGradient>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="390" rx="18" fill="url(#bgM)" stroke="#1E293B" stroke-width="2"/>
+  <text x="40" y="42" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MODCRAFT v2.0 · UNIVERSAL MULTI-VERSION MOD ENGINEERING, PORTING &amp; DEPENDENCY ARCHITECTURE
+  </text>
+
+  <!-- Box 1 -->
+  <rect x="36" y="74" width="235" height="175" rx="14" fill="#0B1324" stroke="#10B981" stroke-width="1.8"/>
+  <text x="54" y="102" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">01 · DECLARATIVE SPEC</text>
+  <text x="54" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Mod Blueprint DSL</text>
+  <text x="54" y="155" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Items, Blocks &amp; Recipes</text>
+  <text x="54" y="176" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Brigadier Commands</text>
+  <text x="54" y="197" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• SpongePowered Mixins</text>
+  <text x="54" y="218" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• EN + FA Bilingual Lang</text>
+
+  <line x1="271" y1="162" x2="305" y2="162" stroke="#10B981" stroke-width="2.2" marker-end="url(#arrE)"/>
+
+  <!-- Box 2 -->
+  <rect x="309" y="74" width="250" height="175" rx="14" fill="#0B1324" stroke="#00FFCC" stroke-width="1.8"/>
+  <text x="327" y="102" fill="#00FFCC" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">02 · VERSION COMPILER</text>
+  <text x="327" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">API Era Scaffolder</text>
+  <text x="327" y="155" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Fabric / NeoForge / Forge / Quilt</text>
+  <text x="327" y="176" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Exact JDK 8 / 17 / 21 Toolchain</text>
+  <text x="327" y="197" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Auto 16×16 Procedural PNGs</text>
+  <text x="327" y="218" fill="#00FFCC" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ Compilable Gradle Project</text>
+
+  <line x1="559" y1="162" x2="593" y2="162" stroke="#10B981" stroke-width="2.2" marker-end="url(#arrE)"/>
+
+  <!-- Box 3 -->
+  <rect x="597" y="74" width="265" height="175" rx="14" fill="#0B1324" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="615" y="102" fill="#A78BFA" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">03 · VERIFICATION &amp; PORT</text>
+  <text x="615" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">SemVer SAT &amp; Mixin Audit</text>
+  <text x="615" y="155" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Fabric SemVer &amp; Maven Ranges</text>
+  <text x="615" y="176" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Mixin Target Collision Scan</text>
+  <text x="615" y="197" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Cross-Version Port Diff Engine</text>
+  <text x="615" y="218" fill="#A78BFA" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ Modrinth SHA-512 Lockfile</text>
+
+  <line x1="862" y1="162" x2="896" y2="162" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrV)"/>
+
+  <!-- Box 4 -->
+  <rect x="900" y="74" width="264" height="175" rx="14" fill="#0B1324" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="918" y="102" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">04 · INTELLIGENCE &amp; UI</text>
+  <text x="918" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Next.js Studio + RAG</text>
+  <text x="918" y="155" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Next.js 15 Obsidian Studio</text>
+  <text x="918" y="176" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Hybrid BM25 Local RAG Index</text>
+  <text x="918" y="197" fill="#94A3B8" font-family="DejaVu Sans, sans-serif" font-size="12">• Optional Gemini Grounding</text>
+  <text x="918" y="218" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ EN / FA Interactive Platform</text>
+
+  <!-- Bottom CLI Strip -->
+  <rect x="36" y="278" width="1128" height="82" rx="14" fill="#081022" stroke="#334155" stroke-width="1.4"/>
+  <text x="58" y="306" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700">
+    MODCRAFT UNIFIED CLI + FASTAPI + NEXT.JS WORKFLOW
+  </text>
+  <text x="58" y="335" fill="#CBD5E1" font-family="DejaVu Sans Mono, monospace" font-size="12">
+    modcraft versions  ·  modcraft init  ·  modcraft blueprint  ·  modcraft port  ·  modcraft scan  ·  modcraft resolve  ·  modcraft ask  ·  modcraft serve
+  </text>
+</svg>

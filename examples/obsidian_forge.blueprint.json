@@ -1,0 +1,73 @@
+{
+  "mod_id": "obsidian_forge",
+  "name": "Obsidian Forge",
+  "mc_version": "1.21.4",
+  "loader": "fabric",
+  "version": "1.0.0",
+  "group": "com.arshiaai",
+  "author": "Arshia Seyedjalili (ArshiaAi)",
+  "description": "Multi-version arcane metallurgy mod engineered with ModCraft v2.0",
+  "license": "MIT",
+  "items": [
+    {
+      "id": "aether_ingot",
+      "name_en": "Aether Ingot",
+      "name_fa": "شمش اتر",
+      "max_stack": 64,
+      "rarity": "rare",
+      "color_hex": "#00FFCC",
+      "tooltip": "Forged inside the Obsidian Forge"
+    },
+    {
+      "id": "void_shard",
+      "name_en": "Void Shard",
+      "name_fa": "تکه خلأ",
+      "max_stack": 16,
+      "rarity": "epic",
+      "color_hex": "#A78BFA"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "obsidian_core",
+      "name_en": "Obsidian Neural Core",
+      "name_fa": "هسته عصبی آبسیدین",
+      "hardness": 5.5,
+      "resistance": 12.0,
+      "luminance": 12,
+      "requires_tool": true,
+      "color_hex": "#10B981"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "obsidian_core_recipe",
+      "recipe_type": "shaped",
+      "result_item": "obsidian_forge:obsidian_core",
+      "count": 1,
+      "pattern": ["AVA", "VEV", "AVA"],
+      "key": {
+        "A": "obsidian_forge:aether_ingot",
+        "V": "obsidian_forge:void_shard",
+        "E": "minecraft:emerald_block"
+      }
+    }
+  ],
+  "commands": [
+    {
+      "name": "obsidianforge",
+      "response_message": "Obsidian Forge v1.0.0 active on Minecraft 1.21.4!",
+      "permission_level": 0
+    }
+  ],
+  "mixins": [
+    {
+      "class_name": "ObsidianServerTickMixin",
+      "target_class": "net.minecraft.server.MinecraftServer",
+      "target_method": "tickServer",
+      "inject_at": "HEAD",
+      "cancellable": false,
+      "side": "common"
+    }
+  ]
+}
