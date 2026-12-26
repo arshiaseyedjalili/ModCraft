@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "ModCraft v2.0: Universal Multi-Version Minecraft Mod Engineering & SemVer/Mixin SAT Platform"
+message: "If you use this software or research in your work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Seyedjalili"
+    given-names: "Arshia"
+    alias: "ArshiaAi"
+    email: "seyedjalili.ai@gmail.com"
+    affiliation: "University of Tehran / Ayandeh.ai"
+repository-code: "https://github.com/arshiaseyedjalili/ModCraft"
+url: "https://github.com/arshiaseyedjalili/ModCraft"
+abstract: "Deterministic multi-version Minecraft mod compiler, cross-version porter (MC 1.12.2 to 1.21.5+), SemVer/Mixin SAT auditor, SHA-512 Modrinth resolver, and Next.js 15 Forge IDE."
+keywords:
+  - "minecraft"
+  - "modding"
+  - "fabric"
+  - "neoforge"
+  - "semver-sat"
+  - "code-generation"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-26"
