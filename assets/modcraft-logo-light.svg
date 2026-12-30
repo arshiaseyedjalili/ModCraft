@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="modcraft 2026 semantic architectural logotype">
+  <defs>
+    <linearGradient id="bg-modcraft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#F2EFE9"/>
+    </linearGradient>
+    <linearGradient id="gold-modcraft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4A017"/>
+      <stop offset="48%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6B4703"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" fill="url(#bg-modcraft)"/>
+  
+  <g transform="translate(56, 60)">
+    
+        <!-- Chiseled Minecraft obsidian isometric hexagon block -->
+        <polygon points="60,4 110,32 110,88 60,116 10,88 10,32" fill="#18181B" stroke="#0B0B0D" stroke-opacity="0.35" stroke-width="2"/>
+        <polygon points="60,12 102,36 102,84 60,108 18,84 18,36" fill="#FAF9F6"/>
+        <!-- Brushed molten-gold Minecraft voxel M-frame -->
+        <path d="M 24 84 L 24 38 L 60 18 L 96 38 L 96 84 L 82 92 L 82 46 L 60 34 L 38 46 L 38 92 Z" fill="#F59E0B"/>
+        <!-- Faceted Minecraft Emerald upper crystal -->
+        <polygon points="60,38 82,50 60,64 38,50" fill="#34D399"/>
+        <polygon points="38,50 60,64 60,82 46,66" fill="#10B981"/>
+        <polygon points="82,50 60,64 60,82 74,66" fill="#059669"/>
+        <!-- Interlocking lower emerald voxel chevron -->
+        <path d="M 42 74 L 60 88 L 78 74 L 78 90 L 60 103 L 42 90 Z" fill="#10B981"/>
+        <polygon points="60,88 78,74 78,81 60,95 42,81 42,74" fill="#34D399" opacity="0.65"/>
+  </g>
+  <g transform="translate(216, 0)">
+    
+        <text x="0" y="126" fill="#0B0B0D" font-family="'Bricolage Grotesque', sans-serif" font-size="48" font-weight="800" letter-spacing="3.5">MOD</text>
+        <text x="134" y="126" fill="#10B981" font-family="'Bricolage Grotesque', sans-serif" font-size="48" font-weight="800" letter-spacing="3.5">CRAFT</text>
+        <!-- Authentic Minecraft stepped voxel gold-and-emerald keystone between MOD and CRAFT -->
+        <rect x="118" y="106" width="10" height="10" fill="#F59E0B"/>
+        <rect x="122" y="110" width="6" height="6" fill="#34D399"/>
+        <rect x="342" y="94" width="60" height="26" fill="#10B981" fill-opacity="0.12" stroke="#F59E0B" stroke-width="1.6"/>
+        <text x="356" y="112" fill="#F59E0B" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">v2.0</text>
+        <line x1="0" y1="146" x2="420" y2="146" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
+        <text x="0" y="170" fill="#52525B" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="2">MINECRAFT MULTI-ERA FORGE · 1.12.2 → 1.21.5+</text>
+  </g>
+</svg>

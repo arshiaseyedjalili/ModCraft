@@ -2,6 +2,15 @@
 
 <div align="center">
 
+<!-- WATCHTOWER_2026_LOGO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/modcraft-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/modcraft-logo-light.svg" />
+  <img alt="ModCraft v2.0 — 2026 Semantic Architectural Logotype" src="./assets/modcraft-logo-dark.svg" width="540" />
+</picture>
+<br />
+
+
 <img src="./assets/modcraft-hero-banner.png" width="100%" alt="مودکرفت نسخه ۲.۰ — پلتفرم جامع مهندسی، ساخت دقیق و پورت مودهای ماینکرفت برای تمام نسخه‌ها" />
 
 <br />
