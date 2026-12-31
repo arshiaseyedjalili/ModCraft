@@ -57,6 +57,13 @@
 
 **ModCraft v2.0** is a deterministic, full-stack **Universal Multi-Version Minecraft Mod Engineering, Porting, Dependency SAT Resolution & AI RAG Platform**.
 
+
+---
+
+## Contributing
+
+Contributions are welcome! Start with a [good first issue](https://github.com/arshiaseyedjalili/ModCraft/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), read [CONTRIBUTING.md](CONTRIBUTING.md), and join [Discussions](https://github.com/arshiaseyedjalili/ModCraft/discussions). Comment on an issue to claim it before opening a pull request.
+
 Minecraft modding breaks relentlessly across versions: Java jumped from `JDK 8` → `JDK 17` → `JDK 21`; descriptors fractured across `mcmod.info`, `fabric.mod.json`, `quilt.mod.json`, `META-INF/mods.toml`, and `META-INF/neoforge.mods.toml`; `1.20.5+` replaced NBT `CompoundTag` with `DataComponentTypes` and `result.item` with `result.id`; `1.21+` singularized data directories (`recipes/` → `recipe/`, `loot_tables/` → `loot_table/`) and replaced `new Identifier(...)` with `Identifier.of(...)`; `1.21.2+` mandated `RegistryKey` item/block settings; and `1.21.4+` introduced required `assets/<id>/items/<item>.json` client item model definitions.
 
 **ModCraft v2.0 encodes every Mojang API era directly into its compiler and UI**, letting you implement **any mod accurately on any Minecraft version** (`1.12.2` through `1.21.5+`, plus forward-compatible dynamic semantic resolution for future releases).
