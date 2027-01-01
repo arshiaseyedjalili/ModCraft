@@ -122,6 +122,8 @@ Minecraft modding breaks relentlessly across versions: Java jumped from `JDK 8` 
 
 ## Quickstart — CLI & Full-Stack Studio
 
+[Start with an annotated item and block blueprint](examples/amber.md).
+
 ### 1. Install the Python Core & CLI
 
 ```bash

@@ -1,0 +1,20 @@
+{
+  "mod_id": "amber",
+  "name": "Amber",
+  "mc_version": "1.21.4",
+  "loader": "fabric",
+  "items": [
+    {
+      "id": "amber_chip",
+      "name_en": "Amber Chip",
+      "max_stack": 16
+    }
+  ],
+  "blocks": [
+    {
+      "id": "amber_tile",
+      "name_en": "Amber Tile",
+      "hardness": 2.5
+    }
+  ]
+}
