@@ -192,3 +192,10 @@ cd web && npm run build
 
 Engineered by **[Arshia Seyedjalili (`ArshiaAi`)](https://github.com/arshiaseyedjalili)** — AI Engineer & Researcher · *Iran's AI Boy (پسر هوش مصنوعی ایران)*.  
 Licensed under the [MIT License](LICENSE).
+
+### Check example translations
+
+Run `python -m pytest -v tests/test_modcraft.py::test_example_language_keys_match`
+from the repository root. The test generates Obsidian Forge in a temporary
+directory and lists missing keys by language. It compares the keys only, so
+translated text can differ.

@@ -174,3 +174,17 @@ def test_cli_commands(tmp_path: Path):
     res_i = runner.invoke(cli, ["init", "skyforge", "--mc", "1.21.4", "--loader", "fabric", "--out", str(out_dir)])
     assert res_i.exit_code == 0
     assert (out_dir / "src/main/resources/fabric.mod.json").exists()
+
+
+def test_example_language_keys_match(tmp_path: Path):
+    example = Path(__file__).resolve().parents[1] / "examples" / "obsidian_forge.blueprint.json"
+    blueprint = ModBlueprint.load_file(example)
+    scaffold_mod(blueprint, tmp_path)
+    lang = tmp_path / "src/main/resources/assets" / blueprint.mod_id / "lang"
+    english = json.loads((lang / "en_us.json").read_text(encoding="utf-8"))
+    persian = json.loads((lang / "fa_ir.json").read_text(encoding="utf-8"))
+    assert english or persian, "Both example language files are empty"
+    assert english.keys() == persian.keys(), (
+        f"Missing in fa_ir.json: {sorted(english.keys() - persian.keys())}; "
+        f"missing in en_us.json: {sorted(persian.keys() - english.keys())}"
+    )
